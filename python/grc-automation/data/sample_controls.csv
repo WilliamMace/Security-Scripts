@@ -1,0 +1,30 @@
+control_id,title,status,notes
+AC-2,Account Management,Implemented,Hybrid with IdP
+AC-3,Access Enforcement,Implemented,
+AC-6,Least Privilege,Implemented,
+AC-7,Unsuccessful Logon Attempts,Implemented,
+AC-17,Remote Access,Implemented,
+AU-2,Event Logging,Implemented,
+AU-3,Content of Audit Records,Implemented,
+AU-6,Audit Record Review Analysis and Reporting,Partially implemented,Hot retention gap
+AU-12,Audit Record Generation,Implemented,
+CM-2,Baseline Configuration,Implemented,
+CM-3,Configuration Change Control,Implemented,
+CM-6,Configuration Settings,Implemented,
+CM-7,Least Functionality,Implemented,
+IA-2,Identification and Authentication Organizational Users,Implemented,
+IA-5,Authenticator Management,Partially implemented,Break-glass key
+IA-8,Identification and Authentication Non-Organizational Users,Implemented,
+IR-4,Incident Handling,Implemented,
+IR-6,Incident Reporting,Implemented,
+IR-8,Incident Response Plan,Implemented,
+RA-3,Risk Assessment,Implemented,
+RA-5,Vulnerability Monitoring and Scanning,Partially implemented,Jump-host baseline scan
+SC-7,Boundary Protection,Implemented,
+SC-8,Transmission Confidentiality and Integrity,Implemented,
+SC-13,Cryptographic Protection,Implemented,
+SC-28,Protection of Information at Rest,Partially implemented,Non-prod snapshots
+SI-2,Flaw Remediation,Implemented,
+SI-3,Malicious Code Protection,Implemented,
+SI-4,System Monitoring,Partially implemented,Integrity monitoring
+PL-2,System Security and Privacy Plans,Implemented,Extra relative to this baseline subset

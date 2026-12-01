@@ -1,0 +1,30 @@
+control_id,title,family
+AC-2,Account Management,AC
+AC-3,Access Enforcement,AC
+AC-6,Least Privilege,AC
+AC-7,Unsuccessful Logon Attempts,AC
+AC-17,Remote Access,AC
+AU-2,Event Logging,AU
+AU-3,Content of Audit Records,AU
+AU-6,Audit Record Review Analysis and Reporting,AU
+AU-12,Audit Record Generation,AU
+CM-2,Baseline Configuration,CM
+CM-3,Configuration Change Control,CM
+CM-6,Configuration Settings,CM
+CM-7,Least Functionality,CM
+IA-2,Identification and Authentication Organizational Users,IA
+IA-5,Authenticator Management,IA
+IA-8,Identification and Authentication Non-Organizational Users,IA
+IR-4,Incident Handling,IR
+IR-6,Incident Reporting,IR
+IR-8,Incident Response Plan,IR
+RA-3,Risk Assessment,RA
+RA-5,Vulnerability Monitoring and Scanning,RA
+SC-7,Boundary Protection,SC
+SC-8,Transmission Confidentiality and Integrity,SC
+SC-12,Cryptographic Key Establishment and Management,SC
+SC-13,Cryptographic Protection,SC
+SC-28,Protection of Information at Rest,SC
+SI-2,Flaw Remediation,SI
+SI-3,Malicious Code Protection,SI
+SI-4,System Monitoring,SI

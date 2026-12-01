@@ -21,6 +21,7 @@ Security-Scripts/
 |   |-- vulnerability-scanner/  # Basic vulnerability assessment tools
 |   |-- compliance-reporting/   # NIST 800-53 compliance report generation
 |   |-- log-parser/             # Security log parsing and analysis
+|   |-- grc-automation/         # POA&M tracker, baseline check, NVD parser
 |
 |-- docs/
 |   |-- setup-guides/           # Environment setup documentation
@@ -46,6 +47,7 @@ Security-Scripts/
 | NIST 800-53 Report Generator | Generates compliance reports mapped to NIST controls | Complete |
 | Vulnerability Scanner | Basic network vulnerability assessment tool | Planned |
 | Log Parser | Parses and correlates security logs from multiple sources | Planned |
+| [GRC Automation Scripts](python/grc-automation/) | Flags overdue POA&M items, compares a control inventory to a baseline, and parses a local NVD-style JSON feed | Complete |
 
 ## Frameworks and Standards
 
