@@ -25,7 +25,7 @@ The POA&M column layout is compatible with `rmf-ato-sample-package/docs/poam.csv
 ## Repository structure
 
 ```
-grc-automation-scripts/
+python/grc-automation/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
